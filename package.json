@@ -1,0 +1,25 @@
+{
+  "name": "xmtp-ai-agent",
+  "version": "1.0.0",
+  "description": "AI-powered XMTP messaging agent",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "gen:keys": "node scripts/generate-keys.js"
+  },
+  "keywords": [
+    "xmtp",
+    "ai",
+    "agent",
+    "messaging"
+  ],
+  "author": "@0xGiwax",
+  "license": "MIT",
+  "dependencies": {
+    "@xmtp/agent-sdk": "^1.2.4",
+    "dotenv": "^17.2.3",
+    "groq-sdk": "^0.37.0"
+  }
+}
